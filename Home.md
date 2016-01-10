@@ -1,4 +1,4 @@
-# Home
+# A Tour of Go 日本語版
 
 ## Deployment
 
